@@ -1,5 +1,5 @@
-# 港澳台IPTV | 2026-12-17 03:08
-# 频道: 30 | 全部端到端验证通过
+# 港澳台IPTV | 2026-12-17 10:52
+# 频道: 29 | 全部端到端验证通过
 # 验证方法: m3u8→ts分片→MPEG-TS 0x47同步字节校验
 
 港台RTHK,#genre#
@@ -7,8 +7,8 @@
 港台電視32,http://45.192.97.170:8880/play/1203.m3u8
 
 TVB翡翠台,#genre#
-无线新闻,https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
 无线星河,http://r.jdshipin.com/Voac4
+无线新闻,https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
 翡翠台,http://r.jdshipin.com/qrfbg
 
 TVB明珠台,#genre#
@@ -66,5 +66,4 @@ Pet Club TV (1080p),https://petclub-samsungaus.amagi.tv/playlist.m3u8
 Lotus TV (720p),https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
 TVB Plus,http://r.jdshipin.com/Nr5jq
 香港佛陀,http://js1.amtb.cn/liveedge/_definst_/livetv/chunklist.m3u8
-香港开电视,http://media.fantv.hk/m3u8/archive/channel2_stream1.m3u8
 

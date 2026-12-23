@@ -1,5 +1,5 @@
-# 港澳台IPTV | 2026-12-23 03:13
-# 频道: 27 | 全部端到端验证通过
+# 港澳台IPTV | 2026-12-23 11:18
+# 频道: 28 | 全部端到端验证通过
 # 验证方法: m3u8→ts分片→MPEG-TS 0x47同步字节校验
 
 港台RTHK,#genre#
@@ -18,7 +18,7 @@ ViuTV,#genre#
 ViuTV,http://r.jdshipin.com/TcKr2
 
 凤凰中文台,#genre#
-凤凰中文,http://120.238.84.45:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
+凤凰中文,http://120.237.39.10:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&down=1
 
 凤凰其他频道,#genre#
 凤凰香港,http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=1067366677706926791&line=2&token=xxx
@@ -56,8 +56,9 @@ Now新聞台,http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
 有線新聞台,http://61.10.2.140:80/live_freedirect/freehd209_h.live/chunklist_w135209556.m3u8
 
 港澳其他频道,#genre#
+CreaTV Channel 15 (720p),https://reflect-creatv.cablecast.tv/live-13/live/stream-1/live.m3u8
 Pet Club TV (1080p),https://petclub-samsungaus.amagi.tv/playlist.m3u8
-TVB Plus,http://r.jdshipin.com/Nr5jq
 Lotus TV (720p),https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
+TVB Plus,http://r.jdshipin.com/Nr5jq
 香港佛陀,http://js1.amtb.cn/liveedge/_definst_/livetv/chunklist.m3u8
 

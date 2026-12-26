@@ -1,4 +1,4 @@
-# 港澳台IPTV | 2026-12-26 02:51
+# 港澳台IPTV | 2026-12-26 10:54
 # 频道: 29 | 全部端到端验证通过
 # 验证方法: m3u8→ts分片→MPEG-TS 0x47同步字节校验
 
@@ -15,7 +15,7 @@ TVB明珠台,#genre#
 明珠台,http://r.jdshipin.com/ZQ4kN
 
 ViuTV,#genre#
-ViuTV,http://r.jdshipin.com/vSJvl
+ViuTV,http://r.jdshipin.com/TcKr2
 
 凤凰中文台,#genre#
 凤凰中文,http://120.238.84.45:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -24,7 +24,7 @@ ViuTV,http://r.jdshipin.com/vSJvl
 凤凰资讯,http://120.234.44.98:18180/TV00000000000000000009@HHZT
 
 凤凰其他频道,#genre#
-凤凰香港,http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=743958446150567809&line=1&token=xxx
+凤凰香港,http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=1067366677706926791&line=2&token=xxx
 
 TVBS（台湾）,#genre#
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8
@@ -60,8 +60,8 @@ Now新聞台,http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
 
 港澳其他频道,#genre#
 Pet Club TV (1080p),https://petclub-samsungaus.amagi.tv/playlist.m3u8
-TVB Plus,http://r.jdshipin.com/Nr5jq
 Lotus TV (720p),https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
-香港佛陀,http://js1.amtb.cn/liveedge/_definst_/livetv/chunklist.m3u8
+TVB Plus,http://r.jdshipin.com/Nr5jq
 香港开电视,http://media.fantv.hk/m3u8/archive/channel2_stream1.m3u8
+香港佛陀,http://js1.amtb.cn/liveedge/_definst_/livetv/chunklist.m3u8
 

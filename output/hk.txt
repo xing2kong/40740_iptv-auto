@@ -1,5 +1,5 @@
-# 港澳台IPTV | 2027-01-02 03:14
-# 频道: 27 | 全部端到端验证通过
+# 港澳台IPTV | 2027-01-02 11:15
+# 频道: 28 | 全部端到端验证通过
 # 验证方法: m3u8→ts分片→MPEG-TS 0x47同步字节校验
 
 港台RTHK,#genre#
@@ -57,7 +57,8 @@ Now新聞台,http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
 
 港澳其他频道,#genre#
 Pet Club TV (1080p),https://petclub-samsungaus.amagi.tv/playlist.m3u8
-Lotus TV (720p),https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
 TVB Plus,http://r.jdshipin.com/Nr5jq
+Lotus TV (720p),https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
 香港佛陀,http://js1.amtb.cn/liveedge/_definst_/livetv/chunklist.m3u8
+香港开电视,http://media.fantv.hk/m3u8/archive/channel2_stream1.m3u8
 
